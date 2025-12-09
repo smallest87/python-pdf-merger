@@ -1,0 +1,16 @@
+build/PDFMergerTool/Analysis-00.toc
+build/PDFMergerTool/base_library.zip
+build/PDFMergerTool/EXE-00.toc
+build/PDFMergerTool/localpycs/pyimod01_archive.pyc
+build/PDFMergerTool/localpycs/pyimod02_importers.pyc
+build/PDFMergerTool/localpycs/pyimod03_ctypes.pyc
+build/PDFMergerTool/localpycs/pyimod04_pywin32.pyc
+build/PDFMergerTool/localpycs/struct.pyc
+build/PDFMergerTool/PDFMergerTool.pkg
+build/PDFMergerTool/PKG-00.toc
+build/PDFMergerTool/PYZ-00.pyz
+build/PDFMergerTool/PYZ-00.toc
+build/PDFMergerTool/warn-PDFMergerTool.txt
+build/PDFMergerTool/xref-PDFMergerTool.html
+dist/PDFMergerTool.exe
+PDFMergerTool.spec
